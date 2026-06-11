@@ -1,0 +1,8 @@
+{
+  "name": "OrthoFlow ERP",
+  "description": "A comprehensive cloud-based P&O Manufacturing ERP SaaS featuring real-time production tracking, smart inventory control, cost estimation, quality checklist, offline-first syncing, and AI-powered insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
